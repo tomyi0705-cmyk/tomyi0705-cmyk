@@ -1,16 +1,14 @@
-## Hi there 👋
+# Hi, I'm tomyi0705 👋
 
-<!--
-**tomyi0705-cmyk/tomyi0705-cmyk** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Developer focused on AI tooling, automation, and open-source utilities.
 
-Here are some ideas to get you started:
+## What I work on
+- AI tooling & agent workflows
+- Automation scripts & CLI utilities
+- Open-source developer tools
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## Tech
+Python · JavaScript / TypeScript · Shell · Git
+
+## Links
+- Email: tomyi0705@gmail.com
